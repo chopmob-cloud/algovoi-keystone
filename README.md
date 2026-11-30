@@ -364,3 +364,14 @@ Documentation: https://docs.algovoi.co.uk/keystone-sdk
 ## Licence
 
 Apache-2.0. See [LICENSE](LICENSE) and each package's `NOTICE`.
+
+## Related
+
+<!-- related:begin -->
+- [`algovoi-fabric`](https://github.com/chopmob-cloud/algovoi-fabric): the Fabric composition spine over Keystone
+- [`algovoi-keystone-alias`](https://github.com/chopmob-cloud/algovoi-keystone-alias): Keystone L2 alias layering over the RFC 8785 JCS substrate
+- [`algovoi-execution-ref`](https://github.com/chopmob-cloud/algovoi-execution-ref): decision-bound execution evidence bound to the keystone
+- [`algovoi-delegation-ref`](https://github.com/chopmob-cloud/algovoi-delegation-ref): content-addressed delegation references for Keystone
+- [`AlgoVoi-Keystone-Connectors`](https://github.com/chopmob-cloud/AlgoVoi-Keystone-Connectors): connectors that bind third-party SDK sends to a keystone decision
+- [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate): the JCS (RFC 8785) canonicalisation substrate underneath
+<!-- related:end -->
