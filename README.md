@@ -368,6 +368,8 @@ Apache-2.0. See [LICENSE](LICENSE) and each package's `NOTICE`.
 ## Related
 
 <!-- related:begin -->
+Part of the AlgoVoi **tooling** category — [browse the tooling category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Atooling).
+
 - [`algovoi-fabric`](https://github.com/chopmob-cloud/algovoi-fabric): the Fabric composition spine over Keystone
 - [`algovoi-keystone-alias`](https://github.com/chopmob-cloud/algovoi-keystone-alias): Keystone L2 alias layering over the RFC 8785 JCS substrate
 - [`algovoi-execution-ref`](https://github.com/chopmob-cloud/algovoi-execution-ref): decision-bound execution evidence bound to the keystone
